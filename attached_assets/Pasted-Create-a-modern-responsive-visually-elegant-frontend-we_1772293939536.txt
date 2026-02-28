@@ -1,0 +1,225 @@
+Create a modern, responsive, visually elegant frontend website for a devotional vegetarian catering service associated with Hare Krishna Vizag (ISKCON). The design should align spiritually and visually with the official website https://www.harekrishnavizag.org
+ while maintaining a clean, modern UI/UX.
+
+This is a simple 4–5 page informational website (no login system). The goal is to clearly communicate what the catering service does in a professional, spiritual, and trustworthy manner.
+
+🎨 DESIGN STYLE REQUIREMENTS
+
+Use soft, light spiritual colors (saffron, cream, white, light gold gradients).
+
+Clean layout with generous white space.
+
+Elegant typography (simple but devotional feel).
+
+Smooth scroll animations.
+
+Subtle fade-in and slide-up effects on sections.
+
+Soft shadows and rounded cards.
+
+Lotus or subtle temple-themed dividers between sections.
+
+Parallax scrolling effect in hero section.
+
+Image sliders where appropriate.
+
+The design should feel:
+Spiritual + Premium + Calm + Trustworthy + Professional.
+
+🏠 PAGE 1: HOME PAGE
+Hero Section:
+
+Full-width realistic background image of ISKCON prasadam feast or devotees serving food.
+
+Overlay gradient (soft saffron to transparent).
+
+Heading:
+"Pure Vegetarian Catering with Devotion"
+
+Subheading:
+"Authentic Satvik food prepared and offered with love."
+
+Buttons:
+
+View Services
+
+Contact Us
+
+Add smooth entrance animations for text.
+
+Add auto-sliding hero images (3 slides minimum).
+
+About Preview Section:
+
+Short introduction about devotional catering.
+
+Two-column layout: text + realistic image of temple kitchen.
+
+Fade-in animation on scroll.
+
+Why Choose Us Section:
+
+Use animated icon cards:
+
+100% Pure Vegetarian
+
+Prepared as Prasadam
+
+Hygienic & Traditional
+
+Suitable for All Events
+
+Devotional Atmosphere
+
+Cards should lift slightly on hover.
+
+Event Categories Slider:
+
+Create sliding cards for:
+
+Wedding Catering
+
+Gruhapravesam
+
+Corporate Events
+
+Temple Festivals
+
+Birthday Functions
+
+Each card should have a realistic image and subtle hover animation.
+
+Call To Action Section:
+
+Soft background color.
+Text:
+"Book your next event with divine taste."
+Animated button with glow effect.
+
+📖 PAGE 2: ABOUT US
+
+Explain Hare Krishna movement briefly.
+
+Include realistic temple interior images.
+
+Include short section about spiritual importance of prasadam.
+
+Add quote section styled beautifully.
+
+Use slide-in animations.
+
+Keep it simple and informative.
+
+🍛 PAGE 3: CATERING SERVICES
+
+List event types.
+
+Create structured menu sections:
+
+Rice Items
+
+Curries
+
+Sweets
+
+Snacks
+
+Use image grid layout.
+
+Add hover zoom effect on food images.
+
+Include sample package cards.
+
+📸 PAGE 4: GALLERY
+
+Masonry style grid.
+
+Realistic high-quality images.
+
+Hover overlay effect with soft transition.
+
+Smooth fade-in animation.
+
+📞 PAGE 5: CONTACT
+
+Clean contact form (Name, Event Date, Guests, Message).
+
+Google Map embed area.
+
+Contact details.
+
+Subtle animation on form fields.
+
+Smooth submit button hover effect.
+
+FOOTER (ON ALL PAGES)
+
+Quick Links
+
+Social icons
+
+Address
+
+Small spiritual quote
+
+Soft background color
+
+Clean layout
+
+ANIMATION REQUIREMENTS
+
+Smooth scrolling
+
+Scroll-triggered fade and slide animations
+
+Hero image auto-slider
+
+Subtle parallax effect
+
+Hover transitions
+
+No excessive flashy animations
+
+Keep it elegant and smooth
+
+IMAGE REQUIREMENTS
+
+Use realistic, high-quality images related to:
+
+ISKCON prasadam
+
+Temple kitchens
+
+Devotees serving food
+
+Vegetarian catering setups
+
+Avoid stock-looking generic catering images.
+
+Images must feel authentic and devotional.
+
+TECH STACK PREFERENCE
+
+Generate using:
+
+React + Tailwind CSS
+
+Or modern HTML + CSS + JavaScript
+
+Fully responsive (mobile-first design)
+
+OVERALL GOAL
+
+The website should:
+
+Clearly explain what the catering service does.
+
+Reflect devotion and purity.
+
+Feel premium but simple.
+
+Impress academic supervisor.
+
+Be professional and spiritually aligned.
+
+Avoid clutter. Keep it elegant and meaningful.
