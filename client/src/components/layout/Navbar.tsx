@@ -35,7 +35,7 @@ export function Navbar() {
               <Leaf className="w-6 h-6" />
             </div>
             <span className={`font-display font-bold text-xl md:text-2xl transition-colors duration-300 ${isScrolled ? "text-foreground" : "text-white drop-shadow-md"}`}>
-              Govinda's Catering
+              AnandBhog
             </span>
           </Link>
 

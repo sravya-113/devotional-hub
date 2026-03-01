@@ -41,7 +41,7 @@ export default function About() {
             >
               {/* srila prabhupada spiritual founder portrait */}
               <img 
-                src="https://pixabay.com/get/g2fd8ed625aeb54bcb5e02f00188f9a616a24f43766e084018e13dfdaa8ecf921a58b4659cdc320a8d7efe9db2a5de4b441f3e369b23b4a1a8c1e2792c4c15d0b_1280.jpg" 
+                src="https://www.harekrishnavizag.org/assets/img/about_3.jpg" 
                 alt="Spiritual Leader" 
                 className="w-full h-full object-cover"
               />

@@ -13,7 +13,7 @@ export function Footer() {
                 <Leaf className="w-6 h-6" />
               </div>
               <span className="font-display font-bold text-2xl text-white">
-                Govinda's
+                AnandBhog
               </span>
             </Link>
             <p className="text-white/60 leading-relaxed">

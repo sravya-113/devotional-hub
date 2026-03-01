@@ -10,7 +10,7 @@ const IMAGES = [
   "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&q=80&w=800",
   "https://www.harekrishnavizag.org/assets/img/slider6c.jpg",
   "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=80&w=800",
-  "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&q=80&w=800",
+  "https://media.istockphoto.com/id/2047574995/photo/festive-season-delights-traditional-cuisine.jpg?s=612x612&w=0&k=20&c=pxrn6BxN5YJ0lUw60wxuK624YHRooKo-3qzeIOmQjXY=",
 ];
 
 export default function Gallery() {

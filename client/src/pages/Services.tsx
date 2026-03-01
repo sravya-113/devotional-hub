@@ -5,7 +5,7 @@ const MENU_CATEGORIES = [
   {
     title: "Rice Varieties",
     items: ["Vegetable Biryani", "Jeera Rice", "Tamarind Rice (Pulihora)", "Curd Rice", "Sweet Pongal", "Bisi Bele Bath"],
-    image: "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&q=80&w=800"
+    image: "https://media.istockphoto.com/id/1292443759/photo/hyderabadi-veg-paneer-dum-biryani-with-mixed-veggies-like-paneer-potato-carrots-peas-cooked.webp?a=1&b=1&s=612x612&w=0&k=20&c=xzrbSon0E2z9O0wclI8cD_IaDeXKoB62rNDUMpgkyzk="
   },
   {
     title: "Exquisite Curries",
@@ -15,7 +15,7 @@ const MENU_CATEGORIES = [
   {
     title: "Sweets & Desserts",
     items: ["Gulab Jamun", "Rasgulla", "Carrot Halwa", "Payasam", "Rasmalai", "Mysore Pak"],
-    image: "https://images.unsplash.com/photo-1589115745163-1d0172db776b?auto=format&fit=crop&q=80&w=800"
+    image: "https://media.istockphoto.com/id/2047574995/photo/festive-season-delights-traditional-cuisine.jpg?s=612x612&w=0&k=20&c=pxrn6BxN5YJ0lUw60wxuK624YHRooKo-3qzeIOmQjXY="
   },
   {
     title: "Snacks & Starters",

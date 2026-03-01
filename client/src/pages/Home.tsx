@@ -47,7 +47,7 @@ export default function Home() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white mb-6">
               <Leaf className="w-4 h-4 text-primary" />
-              <span className="text-sm font-medium tracking-wider uppercase">Authentic Satvik Food</span>
+              <span className="text-sm font-medium tracking-wider uppercase">Food That Nourishes Body & Soul</span>
             </div>
             <h1 className="text-5xl md:text-7xl font-display font-bold text-white mb-6 leading-tight">
               Pure Vegetarian Catering with <span className="text-primary">Devotion</span>
@@ -121,7 +121,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-6">
-              The <span className="text-primary">Govinda's</span> Difference
+              The <span className="text-primary">AnandBhog</span> Difference
             </h2>
             <p className="text-muted-foreground text-lg">
               We go beyond conventional catering to provide an experience that is deeply rooted in Vedic traditions of hospitality and purity.
