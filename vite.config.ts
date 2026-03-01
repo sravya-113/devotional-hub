@@ -19,6 +19,27 @@ export default defineConfig({
   build: {
     outDir: path.resolve(root, "dist/public"),
     emptyOutDir: true,
+    chunkSizeWarningLimit: 600,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          "vendor-react": ["react", "react-dom"],
+          "vendor-router": ["wouter"],
+          "vendor-query": ["@tanstack/react-query"],
+          "vendor-motion": ["framer-motion"],
+          "vendor-forms": ["react-hook-form", "@hookform/resolvers", "zod"],
+          "vendor-carousel": ["embla-carousel-react", "embla-carousel-autoplay"],
+          "vendor-ui": [
+            "@radix-ui/react-dialog",
+            "@radix-ui/react-toast",
+            "@radix-ui/react-tooltip",
+            "@radix-ui/react-label",
+            "@radix-ui/react-select",
+            "@radix-ui/react-slot",
+          ],
+        },
+      },
+    },
   },
   server: {
     fs: {
@@ -27,3 +48,4 @@ export default defineConfig({
     },
   },
 });
+
