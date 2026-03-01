@@ -19,3 +19,6 @@ Thumbs.db
 
 # TypeScript
 *.tsbuildinfo
+
+# Lock file (regenerated per platform for correct native deps)
+package-lock.json
